@@ -11,6 +11,10 @@ const resources = {
       "nav.home": "HOME",
       "nav.profile": "PROFILE",
       "nav.academic": "ACADEMIC",
+      "nav.studentAffairs": "STUDENT AFFAIRS",
+      "nav.bem": "BEM",
+      "nav.dpm": "DPM",
+      "nav.ukm": "UKM",
       "nav.registration": "REGISTRATION",
       "nav.news": "NEWS",
       "nav.history": "History",
@@ -27,10 +31,49 @@ const resources = {
       "nav.siakad": "SIAKAD",
       "nav.elearning": "E-Learning",
       "nav.webmail": "Webmail",
+      "nav.institution": "INSTITUTION",
+      "nav.lppm": "LPPM",
+      "nav.lpmi": "LPMI",
       "nav.phone": "Phone",
       "nav.email": "Email",
       "nav.institute-name": "Pelita Nusantara Technology and Education Institute",
       "nav.institute-short": "ITPPN BUTON",
+      "lembaga.lppm.hero.title": "LPPM - Research and Community Service Institute",
+      "lembaga.lppm.hero.subtitle": "Coordinating research, community service, and innovation that supports sustainable development.",
+      "lembaga.lppm.overview.title": "About LPPM",
+      "lembaga.lppm.overview.text": "LPPM manages research and community service programs, fostering collaboration between academic teams and stakeholders to create real-world impact.",
+      "lembaga.lppm.focus.title": "Key Focus Areas",
+      "lembaga.lppm.focus.items": [
+        "Research capacity building for faculty and students.",
+        "Community empowerment through field activities.",
+        "Research dissemination and knowledge transfer."
+      ],
+      "lembaga.lppm.goals.title": "Strategic Goals",
+      "lembaga.lppm.goals.items": [
+        "Strengthen multidisciplinary research partnerships.",
+        "Increase community service programs with measurable benefits.",
+        "Enhance research publication and innovation outcomes."
+      ],
+      "lembaga.lpmi.hero.title": "LPMI - Institutional Quality Assurance",
+      "lembaga.lpmi.hero.subtitle": "Ensuring academic quality, accreditation readiness, and continuous institutional improvement.",
+      "lembaga.lpmi.overview.title": "About LPMI",
+      "lembaga.lpmi.overview.text": "LPMI leads institutional quality assurance by guiding accreditation, evaluating academic performance, and supporting continuous improvement across all units.",
+      "lembaga.lpmi.responsibilities.title": "Core Responsibilities",
+      "lembaga.lpmi.responsibilities.items": [
+        "Manage internal quality assurance systems and reporting.",
+        "Coordinate accreditation and compliance activities.",
+        "Support curriculum review and academic standardization."
+      ],
+      "lembaga.lpmi.principles.title": "Quality Principles",
+      "lembaga.lpmi.principles.items": [
+        "Continuous improvement based on evidence.",
+        "Transparency and accountability in academic processes.",
+        "Stakeholder collaboration for sustainable excellence."
+      ],
+      "lembaga.lppm.commitment.title": "Research and Community Commitment",
+      "lembaga.lppm.commitment.text": "LPPM is committed to strengthening research quality, empowering communities, and delivering sustainable outputs that support campus development and regional progress.",
+      "lembaga.lpmi.commitment.title": "Quality Commitment",
+      "lembaga.lpmi.commitment.text": "LPMI ensures that institutional quality assurance supports accreditation readiness, academic improvement, and performance excellence across all programs.",
 
       // Footer
       "footer.about": "About ITPPN",
@@ -252,6 +295,36 @@ const resources = {
       "prodi.cta.button": "Register Now",
       "prodi.gallery.title": "Student Activities Gallery",
       "prodi.gallery.description": "Snapshot of academic and non-academic activities of {{program}} students.",
+      "bem.hero.title": "BEM - Student Executive Board",
+      "bem.hero.subtitle": "The voice of students working to strengthen participation, advocacy, and campus leadership.",
+      "bem.overview.title": "What is BEM?",
+      "bem.overview.text": "BEM coordinates student organizations, facilitates student aspirations, and promotes active participation in campus governance.",
+      "bem.mission.title": "Mission of BEM",
+      "bem.mission.items": [
+        "Strengthen student representation and leadership.",
+        "Encourage student welfare and campus creativity.",
+        "Promote transparent communication with campus management."
+      ],
+      "dpm.hero.title": "DPM - Student Representative Council",
+      "dpm.hero.subtitle": "Guardians of academic and student rights through institutional oversight and policy input.",
+      "dpm.overview.title": "What is DPM?",
+      "dpm.overview.text": "DPM represents student voices in institutional policy, ensures accountability, and supports democratic campus governance.",
+      "dpm.responsibilities.title": "DPM Responsibilities",
+      "dpm.responsibilities.items": [
+        "Monitor campus governance and student services.",
+        "Collect and convey student aspirations.",
+        "Participate in decision-making bodies at campus level."
+      ],
+      "ukm.hero.title": "UKM - Student Activity Units",
+      "ukm.hero.subtitle": "A vibrant community of student clubs and activity units that nurtures talent, creativity, and collaboration.",
+      "ukm.overview.title": "What is UKM?",
+      "ukm.overview.text": "UKM provides opportunities for students to grow through extracurricular skills, sports, arts, and social activities.",
+      "ukm.areas.title": "UKM Activity Areas",
+      "ukm.areas.items": [
+        "Sports and athletics.",
+        "Arts, culture, and media.",
+        "Entrepreneurship and community service."
+      ],
 
       // Geography Education Program
       "prodi.geography.title": "Geography Education Program",
@@ -322,6 +395,10 @@ const resources = {
       "nav.home": "BERANDA",
       "nav.profile": "PROFIL",
       "nav.academic": "AKADEMIK",
+      "nav.studentAffairs": "KEMAHASISWAAN",
+      "nav.bem": "BEM",
+      "nav.dpm": "DPM",
+      "nav.ukm": "UKM",
       "nav.registration": "PENDAFTARAN",
       "nav.news": "BERITA",
       "nav.history": "Sejarah",
@@ -338,10 +415,49 @@ const resources = {
       "nav.siakad": "SIAKAD",
       "nav.elearning": "E-Learning",
       "nav.webmail": "Webmail",
+      "nav.institution": "LEMBAGA",
+      "nav.lppm": "LPPM",
+      "nav.lpmi": "LPMI",
       "nav.phone": "Telepon",
       "nav.email": "Email",
       "nav.institute-name": "Institut Teknologi dan Pendidikan Pelita Nusantara",
       "nav.institute-short": "ITPPN BUTON",
+      "lembaga.lppm.hero.title": "LPPM - Lembaga Penelitian dan Pengabdian Masyarakat",
+      "lembaga.lppm.hero.subtitle": "Mengkoordinasikan penelitian, pengabdian masyarakat, dan inovasi untuk mendukung pembangunan berkelanjutan.",
+      "lembaga.lppm.overview.title": "Tentang LPPM",
+      "lembaga.lppm.overview.text": "LPPM mengelola program penelitian dan pengabdian masyarakat, mendorong kolaborasi antara tim akademik dan pemangku kepentingan untuk memberikan dampak nyata.",
+      "lembaga.lppm.focus.title": "Bidang Fokus Utama",
+      "lembaga.lppm.focus.items": [
+        "Peningkatan kapabilitas penelitian bagi dosen dan mahasiswa.",
+        "Pemberdayaan masyarakat melalui kegiatan lapangan.",
+        "Diseminasi hasil penelitian dan pemindahan pengetahuan."
+      ],
+      "lembaga.lppm.goals.title": "Tujuan Strategis",
+      "lembaga.lppm.goals.items": [
+        "Memperkuat kemitraan penelitian multidisiplin.",
+        "Menambah program pengabdian masyarakat dengan manfaat terukur.",
+        "Meningkatkan publikasi penelitian dan hasil inovasi."
+      ],
+      "lembaga.lpmi.hero.title": "LPMI - Lembaga Penjaminan Mutu Institusi",
+      "lembaga.lpmi.hero.subtitle": "Menjamin mutu akademik, kesiapan akreditasi, dan peningkatan berkelanjutan institusi.",
+      "lembaga.lpmi.overview.title": "Tentang LPMI",
+      "lembaga.lpmi.overview.text": "LPMI memimpin penjaminan mutu institusi dengan membimbing akreditasi, mengevaluasi kinerja akademik, dan mendukung peningkatan berkelanjutan di seluruh unit.",
+      "lembaga.lpmi.responsibilities.title": "Tanggung Jawab Utama",
+      "lembaga.lpmi.responsibilities.items": [
+        "Mengelola sistem penjaminan mutu internal dan pelaporannya.",
+        "Mengkoordinasikan akreditasi dan kegiatan kepatuhan.",
+        "Mendukung tinjauan kurikulum dan standar akademik."
+      ],
+      "lembaga.lpmi.principles.title": "Prinsip Mutu",
+      "lembaga.lpmi.principles.items": [
+        "Peningkatan berkelanjutan berbasis bukti.",
+        "Transparansi dan akuntabilitas dalam proses akademik.",
+        "Kolaborasi pemangku kepentingan untuk keunggulan berkelanjutan."
+      ],
+      "lembaga.lppm.commitment.title": "Komitmen Penelitian dan Pengabdian",
+      "lembaga.lppm.commitment.text": "LPPM berkomitmen memperkuat kualitas penelitian, memberdayakan masyarakat, dan menghasilkan keluaran berkelanjutan yang mendukung pengembangan kampus dan kemajuan regional.",
+      "lembaga.lpmi.commitment.title": "Komitmen Mutu",
+      "lembaga.lpmi.commitment.text": "LPMI memastikan penjaminan mutu institusi mendukung kesiapan akreditasi, perbaikan akademik, dan keunggulan kinerja di seluruh program.",
 
       // Footer
       "footer.about": "Tentang ITPPN",
@@ -563,6 +679,36 @@ const resources = {
       "prodi.cta.button": "Daftar Sekarang",
       "prodi.gallery.title": "Galeri Aktivitas Mahasiswa",
       "prodi.gallery.description": "Potret kegiatan akademik dan non-akademik mahasiswa {{program}}.",
+      "bem.hero.title": "BEM - Badan Eksekutif Mahasiswa",
+      "bem.hero.subtitle": "Wadah aspirasi mahasiswa yang memperkuat partisipasi, advokasi, dan kepemimpinan kampus.",
+      "bem.overview.title": "Apa itu BEM?",
+      "bem.overview.text": "BEM mengoordinasikan organisasi kemahasiswaan, memfasilitasi aspirasi mahasiswa, dan mendorong partisipasi aktif dalam tata kelola kampus.",
+      "bem.mission.title": "Misi BEM",
+      "bem.mission.items": [
+        "Memperkuat representasi dan kepemimpinan mahasiswa.",
+        "Mendorong kesejahteraan dan kreativitas kampus.",
+        "Meningkatkan komunikasi yang transparan dengan manajemen kampus."
+      ],
+      "dpm.hero.title": "DPM - Dewan Perwakilan Mahasiswa",
+      "dpm.hero.subtitle": "Penjaga hak akademik dan mahasiswa melalui pengawasan kelembagaan dan masukan kebijakan.",
+      "dpm.overview.title": "Apa itu DPM?",
+      "dpm.overview.text": "DPM mewakili suara mahasiswa dalam kebijakan institusi, memastikan akuntabilitas, dan mendukung tata kelola kampus yang demokratis.",
+      "dpm.responsibilities.title": "Tanggung Jawab DPM",
+      "dpm.responsibilities.items": [
+        "Memantau tata kelola kampus dan layanan mahasiswa.",
+        "Mengumpulkan dan menyampaikan aspirasi mahasiswa.",
+        "Berpartisipasi dalam badan pengambilan keputusan kampus."
+      ],
+      "ukm.hero.title": "UKM - Unit Kegiatan Mahasiswa",
+      "ukm.hero.subtitle": "Komunitas dinamis klub dan unit kegiatan mahasiswa yang memupuk bakat, kreativitas, dan kolaborasi.",
+      "ukm.overview.title": "Apa itu UKM?",
+      "ukm.overview.text": "UKM menyediakan peluang bagi mahasiswa untuk berkembang melalui keterampilan ekstrakurikuler, olahraga, seni, dan kegiatan sosial.",
+      "ukm.areas.title": "Bidang Kegiatan UKM",
+      "ukm.areas.items": [
+        "Olahraga dan atletik.",
+        "Seni, budaya, dan media.",
+        "Kewirausahaan dan pengabdian masyarakat."
+      ],
 
       // Program Pendidikan Geografi
       "prodi.geography.title": "Program Pendidikan Geografi",

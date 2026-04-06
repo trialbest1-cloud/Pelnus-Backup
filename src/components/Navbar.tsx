@@ -64,6 +64,16 @@ export default function Navbar() {
 
             <div className="relative group">
               <button className="flex items-center hover:text-amber-500 transition-colors py-2">
+                {t('nav.institution')} <ChevronDown className="w-4 h-4 ml-1" />
+              </button>
+              <div className="absolute top-full left-0 w-48 bg-white shadow-xl rounded-b-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 flex flex-col overflow-hidden border-t-2 border-amber-500 z-50">
+                <Link href="/lembaga/lppm" className="px-4 py-3 hover:bg-blue-50 hover:text-blue-800 transition-colors border-b border-gray-100">{t('nav.lppm')}</Link>
+                <Link href="/lembaga/lpmi" className="px-4 py-3 hover:bg-blue-50 hover:text-blue-800 transition-colors">{t('nav.lpmi')}</Link>
+              </div>
+            </div>
+
+            <div className="relative group">
+              <button className="flex items-center hover:text-amber-500 transition-colors py-2">
                 {t('nav.academic')} <ChevronDown className="w-4 h-4 ml-1" />
               </button>
               <div className="absolute top-full left-0 w-64 bg-white shadow-xl rounded-b-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 flex flex-col overflow-hidden border-t-2 border-amber-500 z-50">
@@ -73,6 +83,17 @@ export default function Navbar() {
                 <Link href="/prodi/pgsd" className="px-4 py-3 hover:bg-blue-50 hover:text-blue-800 transition-colors border-b border-gray-100">{t('nav.education-elementary')}</Link>
                 <Link href="/prodi/informatika" className="px-4 py-3 hover:bg-blue-50 hover:text-blue-800 transition-colors border-b border-gray-100">{t('nav.informatics')}</Link>
                 <Link href="#" className="px-4 py-3 hover:bg-blue-50 hover:text-blue-800 transition-colors">{t('nav.academic-calendar')}</Link>
+              </div>
+            </div>
+
+            <div className="relative group">
+              <button className="flex items-center hover:text-amber-500 transition-colors py-2">
+                {t('nav.studentAffairs')} <ChevronDown className="w-4 h-4 ml-1" />
+              </button>
+              <div className="absolute top-full left-0 w-48 bg-white shadow-xl rounded-b-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 flex flex-col overflow-hidden border-t-2 border-amber-500 z-50">
+                <Link href="/kemahasiswaan/bem" className="px-4 py-3 hover:bg-blue-50 hover:text-blue-800 transition-colors border-b border-gray-100">{t('nav.bem')}</Link>
+                <Link href="/kemahasiswaan/dpm" className="px-4 py-3 hover:bg-blue-50 hover:text-blue-800 transition-colors border-b border-gray-100">{t('nav.dpm')}</Link>
+                <Link href="/kemahasiswaan/ukm" className="px-4 py-3 hover:bg-blue-50 hover:text-blue-800 transition-colors">{t('nav.ukm')}</Link>
               </div>
             </div>
 
@@ -130,6 +151,13 @@ export default function Navbar() {
               </div>
             </div>
             <div className="flex flex-col border-b border-gray-100">
+              <span className="px-6 py-4 font-semibold text-blue-900">{t('nav.institution')}</span>
+              <div className="flex flex-col bg-gray-50 px-8 py-2 space-y-3">
+                <Link href="/lembaga/lppm" className="text-gray-600 hover:text-amber-500">{t('nav.lppm')}</Link>
+                <Link href="/lembaga/lpmi" className="text-gray-600 hover:text-amber-500">{t('nav.lpmi')}</Link>
+              </div>
+            </div>
+            <div className="flex flex-col border-b border-gray-100">
               <span className="px-6 py-4 font-semibold text-blue-900">{t('nav.academic')}</span>
               <div className="flex flex-col bg-gray-50 px-8 py-2 space-y-3">
                 <Link href="/prodi/pendidikan-geografi" className="text-gray-600 hover:text-amber-500">{t('nav.education-geography')}</Link>
@@ -138,6 +166,14 @@ export default function Navbar() {
                 <Link href="/prodi/pgsd" className="text-gray-600 hover:text-amber-500">{t('nav.education-elementary')}</Link>
                 <Link href="/prodi/informatika" className="text-gray-600 hover:text-amber-500">{t('nav.informatics')}</Link>
                 <Link href="#" className="text-gray-600 hover:text-amber-500">{t('nav.academic-calendar')}</Link>
+              </div>
+            </div>
+            <div className="flex flex-col border-b border-gray-100">
+              <span className="px-6 py-4 font-semibold text-blue-900">{t('nav.studentAffairs')}</span>
+              <div className="flex flex-col bg-gray-50 px-8 py-2 space-y-3">
+                <Link href="/kemahasiswaan/bem" className="text-gray-600 hover:text-amber-500">{t('nav.bem')}</Link>
+                <Link href="/kemahasiswaan/dpm" className="text-gray-600 hover:text-amber-500">{t('nav.dpm')}</Link>
+                <Link href="/kemahasiswaan/ukm" className="text-gray-600 hover:text-amber-500">{t('nav.ukm')}</Link>
               </div>
             </div>
             <Link href="/pendaftaran" className="px-6 py-4 border-b border-gray-100 font-semibold text-blue-900">{t('nav.registration')}</Link>
